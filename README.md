@@ -1,0 +1,8 @@
+# Photo checker for Bulpix
+
+`bulpix-1.onnx` in two parts: `cat bulpix-1.onnx.part1 bulpix-1.onnx.part2 > bulpix-1.onnx`
+SHA-256: `e1db2cebe0a9c012568d440734a0fb1dce5cab7bc9e672d9484c3d8e8da1b963`
+
+- Based on **YOLOX-tiny** by Megvii, Apache License 2.0 (`LICENSE`), https://github.com/Megvii-BaseDetection/YOLOX. The network is unchanged; a small add-on for 61 household objects was trained on top of it, and the output has extra columns for it.
+- The add-on was trained on photos from **Open Images V7** (https://storage.googleapis.com/openimages/web/index.html). The photos are listed as CC BY 2.0, the annotations by Google LLC are CC BY 4.0. Authors and links: `photo-credits.csv.gz`. The photos themselves are not here.
+- It makes mistakes. Don't use it for anything where a wrong answer matters.
