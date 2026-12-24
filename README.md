@@ -8,7 +8,7 @@ SHA-256: `e1db2cebe0a9c012568d440734a0fb1dce5cab7bc9e672d9484c3d8e8da1b963`
 - It makes mistakes. Don't use it for anything where a wrong answer matters.
 
 `bulpix-2.onnx` in four parts: `cat bulpix-2.onnx.part0 bulpix-2.onnx.part1 bulpix-2.onnx.part2 bulpix-2.onnx.part3 > bulpix-2.onnx`
-SHA-256: `42cb074c30b4a9dc66b438b974df7571de75880381c73f62d0ac9a382f8d029c`
+SHA-256: `0bf265865c67bc993048b7d501e232aa00c18ef404c28758bed705714b3c6aa8`
 
 - The picture half of **TinyCLIP ViT-40M/32** by Microsoft, MIT License (`LICENSE-TinyCLIP`), https://github.com/microsoft/Cream/tree/main/TinyCLIP, converted to ONNX and stored in 8 bits.
 - The last part was trained for Bulpix on photos from **Open Images** (CC BY 2.0). `attributions-bulpix-2.csv` names the author of every photo used. Labels: Google LLC, CC BY 4.0.
