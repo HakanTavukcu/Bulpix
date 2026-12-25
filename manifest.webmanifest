@@ -1,0 +1,26 @@
+{
+ "id": "/Bulpix/",
+ "name": "Bulpix",
+ "short_name": "Bulpix",
+ "description": "One surprise moment a day. Find the object, take the photo, see what your friends found.",
+ "start_url": "/Bulpix/",
+ "scope": "/Bulpix/",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#27132F",
+ "theme_color": "#27132F",
+ "icons": [
+  {
+   "src": "icon.png",
+   "sizes": "1024x1024",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon.png",
+   "sizes": "1024x1024",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
